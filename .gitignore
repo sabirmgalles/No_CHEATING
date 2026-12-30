@@ -1,0 +1,9 @@
+.env
+*.db
+__pycache__/
+evidence/
+node_modules/
+frontend/dist/
+e2e/artifacts/
+camera_check*.jpg
+*.pt
